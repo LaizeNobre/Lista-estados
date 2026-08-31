@@ -1,3 +1,14 @@
+# Sobre o projeto 🤔
+**`Por Laize Samilly 👩‍💻`**
+
+Esse repositório foi criado para fins educativos, onde fazemos uma listagem dos estados brasileiros e seus dados praticando React, props, useState e o consumo de APIs. Ao rodar o código, o resultado obtido foi esse:
+
+![Página 1](./imgs/Img1.png)
+![Página 2](./imgs/Img2.png)
+![Pagina 3](./imgs/Img3.png)
+
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
